@@ -1,0 +1,57 @@
+FROM ubuntu:22.04
+ENV DEBIAN_FRONTEND=noninteractive
+
+# Dipendenze di base + build toolchain + dipendenze UHD/OAI
+RUN apt update && apt install -y \
+    git build-essential cmake autoconf automake libtool m4 bison flex \
+    libsctp-dev libconfig++-dev libffi-dev libncurses5-dev libtinfo5 \
+    net-tools iproute2 iputils-ping sudo python3 python3-pip python3-mako \
+    pkg-config libusb-1.0-0-dev \
+    libboost-all-dev \
+    xxd libulfius-dev \
+    liblapacke-dev libblas-dev libforms-dev libcap-dev libglfw3-dev \
+    libgl1-mesa-dev libglu1-mesa-dev freeglut3-dev npm \
+ && apt clean
+# ------------------------------------------------------------
+# UHD 4.6.x (build da sorgente → /usr/local)
+# ------------------------------------------------------------
+# UHD 4.6
+WORKDIR /opt
+RUN git clone --branch v4.6.0.0 https://github.com/EttusResearch/uhd.git /opt/uhd
+WORKDIR /opt/uhd/host
+RUN mkdir build && cd build && \
+    cmake -DCMAKE_BUILD_TYPE=Release -DENABLE_PYTHON3=ON .. && \
+    make -j"$(nproc)" && make install && ldconfig && \
+    # scarica le immagini FPGA/firmware per coerenza
+    /usr/local/lib/uhd/utils/uhd_images_downloader.py
+
+
+# ------------------------------------------------------------
+# OAI 5G v2.3.0 (compilato contro UHD in /usr/local)
+# ------------------------------------------------------------
+WORKDIR /opt
+RUN git clone https://gitlab.eurecom.fr/oai/openairinterface5g.git -b v2.3.0 --depth 1
+WORKDIR /opt/openairinterface5g
+
+# ASN1C (quella usata da OAI)
+RUN git clone https://github.com/open5gs/asn1c.git /opt/asn1c-oai && \
+    cd /opt/asn1c-oai && autoreconf -iv && ./configure && make -j"$(nproc)" && make install
+
+# SIMDe headers (usati dal PHY)
+RUN git clone https://github.com/simd-everywhere/simde.git /opt/simde && \
+    cp -r /opt/simde/simde /usr/local/include/
+
+# Build gNB (USRP) — si linkerà alla UHD 4.6 in /usr/local
+WORKDIR /opt/openairinterface5g
+RUN ./cmake_targets/build_oai -w USRP --gNB --build-lib "" --noavx512
+
+# Utente non-root
+RUN useradd -ms /bin/bash oai && echo "oai ALL=(ALL) NOPASSWD:ALL" >> /etc/sudoers
+USER oai
+WORKDIR /home/oai
+
+# Script init (lascia i binari UHD senza path assoluto, così usa /usr/local/bin)
+COPY demo_restart_gnb_3996_20MHz.conf /opt/openairinterface5g/targets/PROJECTS/GENERIC-NR-5GC/CONF/
+COPY --chown=oai:oai openai_gnb_init.sh /mnt/oai/openai_gnb_init.sh
+CMD ["/mnt/oai/openai_gnb_init.sh"]
+

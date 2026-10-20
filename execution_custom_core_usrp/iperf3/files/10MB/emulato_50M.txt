@@ -1,0 +1,60 @@
+warning: UDP block size 1350 exceeds TCP MSS 1348, may result in fragmentation / drops
+Connecting to host 10.46.0.1, port 5201
+[  5] local 10.46.0.2 port 52170 connected to 10.46.0.1 port 5201
+[ ID] Interval           Transfer     Bitrate         Total Datagrams
+[  5]   0.00-1.00   sec  2.00 MBytes  16.8 Mbits/sec  1553  
+[  5]   1.00-2.00   sec  3.45 MBytes  28.9 Mbits/sec  2677  
+[  5]   2.00-3.00   sec  3.79 MBytes  31.8 Mbits/sec  2941  
+[  5]   3.00-4.00   sec  3.81 MBytes  31.9 Mbits/sec  2956  
+[  5]   4.00-5.00   sec  4.09 MBytes  34.3 Mbits/sec  3176  
+[  5]   5.00-6.00   sec  4.37 MBytes  36.6 Mbits/sec  3393  
+[  5]   6.00-7.00   sec  4.42 MBytes  37.1 Mbits/sec  3433  
+[  5]   7.00-8.00   sec  4.09 MBytes  34.3 Mbits/sec  3180  
+[  5]   8.00-9.00   sec  4.07 MBytes  34.2 Mbits/sec  3163  
+[  5]   9.00-10.00  sec  4.35 MBytes  36.5 Mbits/sec  3382  
+[  5]  10.00-11.00  sec  4.72 MBytes  39.6 Mbits/sec  3664  
+[  5]  11.00-12.00  sec  4.04 MBytes  33.9 Mbits/sec  3139  
+[  5]  12.00-13.00  sec  4.34 MBytes  36.4 Mbits/sec  3369  
+[  5]  13.00-14.00  sec  4.11 MBytes  34.5 Mbits/sec  3195  
+[  5]  14.00-15.00  sec  4.10 MBytes  34.4 Mbits/sec  3187  
+[  5]  15.00-16.00  sec  4.10 MBytes  34.4 Mbits/sec  3187  
+[  5]  16.00-17.00  sec  4.33 MBytes  36.3 Mbits/sec  3362  
+[  5]  17.00-18.00  sec  4.39 MBytes  36.8 Mbits/sec  3407  
+[  5]  18.00-19.00  sec  3.64 MBytes  30.5 Mbits/sec  2824  
+[  5]  19.00-20.00  sec  3.30 MBytes  27.7 Mbits/sec  2561  
+[  5]  20.00-21.00  sec  3.55 MBytes  29.7 Mbits/sec  2755  
+[  5]  21.00-22.00  sec  3.24 MBytes  27.2 Mbits/sec  2520  
+[  5]  22.00-23.00  sec  3.55 MBytes  29.8 Mbits/sec  2759  
+[  5]  23.00-24.00  sec  3.82 MBytes  32.1 Mbits/sec  2969  
+[  5]  24.00-25.00  sec  4.12 MBytes  34.6 Mbits/sec  3201  
+[  5]  25.00-26.00  sec  3.84 MBytes  32.2 Mbits/sec  2982  
+[  5]  26.00-27.00  sec  4.11 MBytes  34.5 Mbits/sec  3196  
+[  5]  27.00-28.00  sec  3.84 MBytes  32.2 Mbits/sec  2979  
+[  5]  28.00-29.00  sec  4.13 MBytes  34.7 Mbits/sec  3211  
+[  5]  29.00-30.00  sec  3.63 MBytes  30.5 Mbits/sec  2821  
+[  5]  30.00-31.00  sec  4.13 MBytes  34.7 Mbits/sec  3209  
+[  5]  31.00-32.00  sec  4.11 MBytes  34.5 Mbits/sec  3196  
+[  5]  32.00-33.00  sec  4.15 MBytes  34.8 Mbits/sec  3220  
+[  5]  33.00-34.00  sec  3.79 MBytes  31.8 Mbits/sec  2941  
+[  5]  34.00-35.00  sec  3.88 MBytes  32.6 Mbits/sec  3015  
+[  5]  35.00-36.00  sec  3.82 MBytes  32.0 Mbits/sec  2966  
+[  5]  36.00-37.00  sec  3.90 MBytes  32.7 Mbits/sec  3028  
+[  5]  37.00-38.00  sec  4.12 MBytes  34.6 Mbits/sec  3201  
+[  5]  38.00-39.00  sec  3.81 MBytes  32.0 Mbits/sec  2960  
+[  5]  39.00-40.00  sec  4.09 MBytes  34.3 Mbits/sec  3179  
+[  5]  40.00-41.00  sec  4.16 MBytes  34.9 Mbits/sec  3232  
+[  5]  41.00-42.00  sec  3.56 MBytes  29.9 Mbits/sec  2769  
+[  5]  42.00-43.00  sec  4.13 MBytes  34.7 Mbits/sec  3210  
+[  5]  43.00-44.00  sec  3.54 MBytes  29.7 Mbits/sec  2751  
+[  5]  44.00-45.00  sec  3.54 MBytes  29.7 Mbits/sec  2751  
+[  5]  45.00-46.00  sec  3.71 MBytes  31.1 Mbits/sec  2881  
+[  5]  46.00-47.00  sec  3.82 MBytes  32.1 Mbits/sec  2969  
+[  5]  47.00-48.00  sec  4.15 MBytes  34.8 Mbits/sec  3224  
+[  5]  48.00-49.00  sec  3.85 MBytes  32.3 Mbits/sec  2993  
+[  5]  49.00-50.00  sec  4.18 MBytes  35.0 Mbits/sec  3243  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Jitter    Lost/Total Datagrams
+[  5]   0.00-50.00  sec   196 MBytes  32.8 Mbits/sec  0.000 ms  0/152080 (0%)  sender
+[  5]   0.00-50.18  sec   196 MBytes  32.7 Mbits/sec  0.217 ms  0/152079 (0%)  receiver
+
+iperf Done.

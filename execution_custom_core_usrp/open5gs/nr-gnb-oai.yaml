@@ -1,0 +1,54 @@
+services:
+  oai_gnb1:
+    build:
+      context: ./oai_gnb
+      dockerfile: Dockerfile_oai
+    image: docker_oai-gnb
+    container_name: oai_gnb_1
+    privileged: true
+    network_mode: "host"          # <— fondamentale per USRP X310 e bind SCTP/GTPU
+    cap_add: [SYS_NICE, IPC_LOCK, NET_ADMIN, SYS_PTRACE]
+    ulimits:
+      memlock: -1
+      rtprio: 99
+      nofile: 65536
+      stack: 67108864
+    shm_size: "1g"
+    command: ["/bin/bash", "-lc", "/mnt/oai/oai_gnb_init.sh"]
+    volumes:
+      - ./oai_gnb:/shared/oai_gnb
+      - ./oai_gnb/oai_gnb_init.sh:/mnt/oai/oai_gnb_init.sh:ro
+      - ./oai_gnb/config_generated:/home/oai/gnb_config
+      - /dev/hugepages:/dev/hugepages
+      - /dev:/dev
+      - /usr/lib/uhd:/usr/lib/uhd
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=oai-gnb-1
+      - CONF_DIR=/home/oai/gnb_config
+
+  oai_gnb2:
+    image: docker_oai-gnb
+    container_name: oai_gnb_2
+    privileged: true
+    network_mode: "host"          # <— idem
+    cap_add: [SYS_NICE, IPC_LOCK, NET_ADMIN, SYS_PTRACE]
+    ulimits:
+      memlock: -1
+      rtprio: 99
+      nofile: 65536
+      stack: 67108864
+    shm_size: "1g"
+    command: ["/bin/bash", "-lc", "/mnt/oai/oai_gnb_init.sh"]
+    volumes:
+      - ./oai_gnb:/shared/oai_gnb
+      - ./oai_gnb/oai_gnb_init.sh:/mnt/oai/oai_gnb_init.sh:ro
+      - ./oai_gnb/config_generated:/home/oai/gnb_config
+      - /dev/hugepages:/dev/hugepages
+      - /dev:/dev
+      - /usr/lib/uhd:/usr/lib/uhd
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=oai-gnb-2
+      - CONF_DIR=/home/oai/gnb_config
+

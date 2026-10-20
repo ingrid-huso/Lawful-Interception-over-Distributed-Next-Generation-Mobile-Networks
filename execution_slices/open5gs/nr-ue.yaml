@@ -1,0 +1,54 @@
+﻿version: '3'
+services:
+  nr_ue1:
+    image: docker_ueransim_2_slices_core
+    container_name: nr_ue_1
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file:
+      - .env
+    environment:
+      - COMPONENT_NAME=ueransim-ue-1
+      - PULSE_SERVER=tcp:${HOST_IP}:34567
+    expose:
+      - "4997/udp"
+    #devices:
+    #  - /dev/snd/
+    cap_add:
+      - NET_ADMIN
+    privileged: true
+    networks:
+      default:
+        ipv4_address: ${NR_UE_IP_1}
+  nr_ue2:
+    image: docker_ueransim_2_slices_core
+    container_name: nr_ue_2
+    stdin_open: true
+    tty: true
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file:
+      - .env
+    environment:
+      - COMPONENT_NAME=ueransim-ue-2
+      - PULSE_SERVER=tcp:${HOST_IP}:34567
+    expose:
+      - "4997/udp"
+    #devices:
+    #  - /dev/snd/
+    cap_add:
+      - NET_ADMIN
+    privileged: true
+    networks:
+      default:
+        ipv4_address: ${NR_UE_IP_2}
+networks:
+  default:
+    name: open5gs_default
+    external: true

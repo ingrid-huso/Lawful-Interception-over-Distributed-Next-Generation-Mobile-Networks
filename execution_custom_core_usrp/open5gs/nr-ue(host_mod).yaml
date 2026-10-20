@@ -1,0 +1,47 @@
+version: '3'
+
+services:
+  nr_ue1_file:
+    image: docker_ueransim_2_core
+    container_name: nr_ue_1_file
+    network_mode: "host"
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    stdin_open: true
+    tty: true
+
+    #IMPORTANTISSIMO:bypassa CMD /ueransim_image_init.sh
+    command: ["/bin/bash", "-lc", "sleep infinity"]
+
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /dev:/dev
+      - /run/dbus:/run/dbus
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=ue-new-1-file
+      - DBUS_SYSTEM_BUS_ADDRESS=unix:path=/run/dbus/system_bus_socket
+
+  nr_ue2_file:
+    image: docker_ueransim_2_core
+    container_name: nr_ue_2_file
+    network_mode: "host"
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+    stdin_open: true
+    tty: true
+    command: ["/bin/bash", "-lc", "sleep infinity"]
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /dev:/dev
+      - /run/dbus:/run/dbus
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=ue-new-2-file
+      - DBUS_SYSTEM_BUS_ADDRESS=unix:path=/run/dbus/system_bus_socket

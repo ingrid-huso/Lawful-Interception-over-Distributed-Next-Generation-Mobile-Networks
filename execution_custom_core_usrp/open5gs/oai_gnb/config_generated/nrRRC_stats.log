@@ -1,0 +1,10 @@
+UE 0 CU UE ID 1 DU UE ID 64165 RNTI faa5 random identity 404de0d85b000000:
+    last RRC activity: 6683 seconds ago
+    PDU session 0 ID 2 status established
+    associated DU:  (local/integrated CU-DU)
+    servingCellId 0 MeasResultNR for phyCellId 1:
+      resultSSB: RSRP -77 dBm RSRQ -11.5 dB SINR 6.0 dB
+
+1 connected DUs 
+[1] DU ID 3585 (gNB-OAI-2) integrated DU-CU: nrCellID 22345678, PCI 1, SSB ARFCN 621312
+    TDD: band 78 ARFCN 620040 SCS 30 (kHz) PRB 106

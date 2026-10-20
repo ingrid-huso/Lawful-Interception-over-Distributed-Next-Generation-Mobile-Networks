@@ -1,0 +1,2213 @@
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 14:43:43.364: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 14:43:43.364: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 14:43:43.367: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 14:43:43.367: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 14:43:43.369: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 14:43:43.371: [sbi] INFO: [1c3ee3d0-948d-41f0-a41e-238e6f56925b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 14:55:52.480: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 14:55:52.480: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 14:55:52.493: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 14:55:52.494: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 14:55:52.494: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 14:55:52.497: [sbi] INFO: [ced4f13c-948e-41f0-8fac-41953d5f5ffb] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 15:31:26.321: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 15:31:26.321: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 15:31:26.324: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 15:31:26.325: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 15:31:26.381: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 15:31:26.399: [sbi] INFO: [c6b39008-9493-41f0-8660-1bad1d1a07d6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 15:54:24.375: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 15:54:24.375: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 15:54:24.402: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 15:54:24.402: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 15:54:24.405: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 15:54:24.423: [sbi] INFO: [fc198c86-9496-41f0-b3aa-13b39609545d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 17:00:08.555: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 17:00:08.555: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 17:00:08.562: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 17:00:08.563: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 17:00:08.652: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 17:00:08.654: [sbi] INFO: [2b009504-94a0-41f0-a2e5-afe29ad6204a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 17:29:51.895: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 17:29:51.895: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 17:29:51.897: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 17:29:51.897: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 17:29:51.902: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 17:29:51.921: [sbi] INFO: [51f3eb94-94a4-41f0-8b1d-07a0e563115b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 17:53:12.931: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 17:53:12.931: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 17:53:12.961: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 17:53:12.962: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 17:53:12.963: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 17:53:12.965: [sbi] INFO: [950b3c5e-94a7-41f0-9bb5-053a0d3cc058] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/18 18:13:37.077: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/18 18:13:37.077: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/18 18:13:37.079: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/18 18:13:37.079: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/18 18:13:37.087: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/18 18:13:37.089: [sbi] INFO: [6eaee86e-94aa-41f0-a445-ad81e785ceec] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/19 13:05:48.923: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/19 13:05:48.923: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/19 13:05:49.268: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/19 13:05:49.325: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/19 13:05:49.341: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/19 13:05:49.374: [sbi] INFO: [996a7ae8-9548-41f0-b1aa-bd5290351cbf] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/19 14:43:56.032: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/19 14:43:56.032: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/19 14:43:56.087: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/19 14:43:56.097: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/19 14:43:56.103: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/19 14:43:56.107: [sbi] INFO: [4e3b36c6-9556-41f0-9963-35f9565407a2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/19 14:57:22.342: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/19 14:57:22.342: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/19 14:57:22.344: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/19 14:57:22.344: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/19 14:57:22.344: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/19 14:57:22.346: [sbi] INFO: [2ece9e84-9558-41f0-a273-c3132e722b25] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 13:04:03.284: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 13:04:03.284: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 13:04:03.287: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 13:04:03.287: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 13:04:03.369: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 13:04:03.401: [sbi] INFO: [d97e1f9c-97a3-41f0-974d-6781c94ed6e6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 13:48:14.215: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 13:48:14.215: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 13:48:14.290: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 13:48:14.291: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 13:48:14.319: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 13:48:14.412: [sbi] INFO: [059d2450-97aa-41f0-ae0f-17064800256f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 15:21:12.274: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 15:21:12.275: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 15:21:12.312: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 15:21:12.312: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 15:21:12.313: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 15:21:12.331: [sbi] INFO: [025e59dc-97b7-41f0-ae83-f9d33d815e07] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 15:43:37.537: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 15:43:37.537: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 15:43:37.547: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 15:43:37.547: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 15:43:37.551: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 15:43:37.556: [sbi] INFO: [243177d0-97ba-41f0-83ec-5591d4459902] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 16:01:46.698: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 16:01:46.698: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 16:01:46.699: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 16:01:46.699: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 16:01:46.715: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 16:01:46.718: [sbi] INFO: [ad61b69e-97bc-41f0-8e78-4561346453ac] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 16:51:17.046: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 16:51:17.046: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 16:51:17.050: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 16:51:17.051: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 16:51:17.074: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 16:51:17.120: [sbi] INFO: [97d953c0-97c3-41f0-beb0-99ecd3336c5f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 17:15:42.570: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 17:15:42.570: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 17:15:42.602: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 17:15:42.602: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 17:15:42.603: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 17:15:42.604: [sbi] INFO: [0161fa6a-97c7-41f0-9c86-1d823de8039f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 22:38:20.316: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 22:38:20.319: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 22:38:20.386: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 22:38:20.386: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 22:38:20.392: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 22:38:20.399: [sbi] INFO: [1384851e-97f4-41f0-a09f-53cc96fc313c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 22:43:51.079: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 22:43:51.079: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 22:43:51.158: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 22:43:51.197: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 22:43:51.325: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 22:43:51.529: [sbi] INFO: [d8acc8d8-97f4-41f0-b606-7d4e3b6ab06b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/22 22:55:04.330: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/22 22:55:04.330: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/22 22:55:04.332: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/22 22:55:04.332: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/22 22:55:04.333: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/22 22:55:04.383: [sbi] INFO: [69ec3eea-97f6-41f0-bbf6-41dc4869e107] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/26 21:52:08.963: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/26 21:52:08.963: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/26 21:52:08.967: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/26 21:52:08.968: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/26 21:52:08.968: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/26 21:52:08.972: [sbi] INFO: [49483dd2-9b12-41f0-96b3-193b76372523] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/26 21:56:58.377: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/26 21:56:58.377: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/26 21:56:58.381: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/26 21:56:58.381: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/26 21:56:58.382: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/26 21:56:58.384: [sbi] INFO: [f5c93b56-9b12-41f0-8608-99933c7f25c3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/26 22:09:57.935: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/26 22:09:57.935: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/26 22:09:57.939: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/26 22:09:57.939: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/26 22:09:57.939: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/26 22:09:57.943: [sbi] INFO: [c670534c-9b14-41f0-8040-19e02efba8f3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/26 22:34:36.415: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/26 22:34:36.415: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/26 22:34:36.418: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/26 22:34:36.418: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/26 22:34:36.419: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/26 22:34:36.422: [sbi] INFO: [37ae679e-9b18-41f0-802f-595aa58c3b2d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/26 22:50:48.488: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/26 22:50:48.488: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/26 22:50:48.492: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/26 22:50:48.492: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/26 22:50:48.492: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/26 22:50:48.496: [sbi] INFO: [7b150edc-9b1a-41f0-afca-89ddc1190d56] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 10:33:59.011: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 10:33:59.011: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 10:33:59.013: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 10:33:59.013: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 10:33:59.013: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 10:33:59.015: [sbi] INFO: [b697b70e-9b7c-41f0-a1de-b989e5bfc9d3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 11:28:32.642: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 11:28:32.642: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 11:28:32.643: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 11:28:32.643: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 11:28:32.643: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 11:28:32.644: [sbi] INFO: [55d4035c-9b84-41f0-bd2c-5be9e67fdad5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 11:31:06.855: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 11:31:06.855: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 11:31:06.857: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 11:31:06.857: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 11:31:06.857: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 11:31:06.858: [sbi] INFO: [b1bf31be-9b84-41f0-9bbf-791b80aec59c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 11:49:18.769: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 11:49:18.769: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 11:49:18.771: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 11:49:18.771: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 11:49:18.771: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 11:49:18.772: [sbi] INFO: [3c941154-9b87-41f0-ad90-496774f4b641] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 11:52:31.658: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 11:52:31.658: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 11:52:31.659: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 11:52:31.659: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 11:52:31.660: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 11:52:31.660: [sbi] INFO: [af8c7d22-9b87-41f0-8374-6d0c157c9160] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 12:22:19.531: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 12:22:19.531: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 12:22:19.534: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 12:22:19.534: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 12:22:19.535: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 12:22:19.537: [sbi] INFO: [d9348378-9b8b-41f0-96c1-839dec591ef3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 12:39:10.157: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 12:39:10.157: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 12:39:10.159: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 12:39:10.159: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 12:39:10.159: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 12:39:10.161: [sbi] INFO: [3395a6ce-9b8e-41f0-ae56-97ecd405d006] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 12:57:18.463: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 12:57:18.463: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 12:57:18.464: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 12:57:18.465: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 12:57:18.465: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 12:57:18.466: [sbi] INFO: [bc43e7fe-9b90-41f0-a5a5-11f14da809f8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:01:26.888: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:01:26.888: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:01:26.890: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:01:26.890: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:01:26.890: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:01:26.892: [sbi] INFO: [50569306-9b91-41f0-839d-4d7f2f4b6a58] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:06:58.872: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:06:58.872: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:06:58.873: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:06:58.873: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:06:58.873: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:06:58.874: [sbi] INFO: [16373ef4-9b92-41f0-97a4-8dc97970aeb2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:17:15.236: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:17:15.236: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:17:15.237: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:17:15.237: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:17:15.237: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:17:15.238: [sbi] INFO: [8598e134-9b93-41f0-acac-d77729a307e5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:33:16.060: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:33:16.060: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:33:16.062: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:33:16.062: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:33:16.062: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:33:16.063: [sbi] INFO: [c24b191a-9b95-41f0-8d7f-87b8f8c21e21] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:35:54.437: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:35:54.437: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:35:54.438: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:35:54.439: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:35:54.439: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:35:54.440: [sbi] INFO: [20b17e54-9b96-41f0-bf78-f973058edb02] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 13:42:34.011: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 13:42:34.011: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 13:42:34.012: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 13:42:34.013: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 13:42:34.013: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 13:42:34.013: [sbi] INFO: [0edb9cf4-9b97-41f0-8479-19179a2c54d2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 14:13:40.809: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 14:13:40.809: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 14:13:40.812: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 14:13:40.812: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 14:13:40.812: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 14:13:40.814: [sbi] INFO: [678e9500-9b9b-41f0-9818-d17886356ec8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 14:39:31.354: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 14:39:31.354: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 14:39:31.356: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 14:39:31.356: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 14:39:31.356: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 14:39:31.357: [sbi] INFO: [03c0d106-9b9f-41f0-89fc-cd3c96d6d1a9] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 14:47:02.936: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 14:47:02.936: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 14:47:02.939: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 14:47:02.939: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 14:47:02.940: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 14:47:02.943: [sbi] INFO: [10eaed48-9ba0-41f0-a568-f135b069ba26] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 15:00:37.361: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 15:00:37.361: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 15:00:37.363: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 15:00:37.363: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 15:00:37.363: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 15:00:37.364: [sbi] INFO: [f65a3c98-9ba1-41f0-ae6d-1f4a71f5d3c6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 16:01:00.666: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 16:01:00.666: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 16:01:00.668: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 16:01:00.669: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 16:01:00.669: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 16:01:00.671: [sbi] INFO: [6602bd88-9baa-41f0-8ebe-d713e0359e65] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 16:27:30.724: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 16:27:30.724: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 16:27:30.725: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 16:27:30.726: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 16:27:30.726: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 16:27:30.727: [sbi] INFO: [19c2340e-9bae-41f0-a32c-cddd9731d700] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 17:56:25.702: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 17:56:25.702: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 17:56:25.704: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 17:56:25.704: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 17:56:25.704: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 17:56:25.706: [sbi] INFO: [85a75058-9bba-41f0-aedc-c9588b92af04] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 19:05:48.382: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 19:05:48.382: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 19:05:48.383: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 19:05:48.383: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 19:05:48.383: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 19:05:48.384: [sbi] INFO: [36cdc5ac-9bc4-41f0-9508-39f25df93201] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 19:21:23.196: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 19:21:23.196: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 19:21:23.197: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 19:21:23.197: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 19:21:23.197: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 19:21:23.198: [sbi] INFO: [63ff0782-9bc6-41f0-9d95-9527d2a8b382] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 19:44:23.427: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 19:44:23.427: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 19:44:23.429: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 19:44:23.429: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 19:44:23.429: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 19:44:23.430: [sbi] INFO: [9aada830-9bc9-41f0-95c9-873f66b67deb] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 19:47:51.787: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 19:47:51.787: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 19:47:51.789: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 19:47:51.789: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 19:47:51.789: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 19:47:51.790: [sbi] INFO: [16dedeb0-9bca-41f0-9b54-f78b06f3a475] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 19:51:26.663: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 19:51:26.663: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 19:51:26.664: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 19:51:26.665: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 19:51:26.665: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 19:51:26.666: [sbi] INFO: [96f24e66-9bca-41f0-ad7d-3d9df1ec735c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 20:04:33.528: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 20:04:33.528: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 20:04:33.529: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 20:04:33.529: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 20:04:33.529: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 20:04:33.530: [sbi] INFO: [6bf4570c-9bcc-41f0-80c1-85d9e3506d42] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 20:17:08.232: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 20:17:08.232: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 20:17:08.235: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 20:17:08.235: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 20:17:08.235: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 20:17:08.237: [sbi] INFO: [2dcb3dae-9bce-41f0-ae9c-ad8d8e22a5fd] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/27 23:28:46.626: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/27 23:28:46.626: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/27 23:28:46.627: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/27 23:28:46.627: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/27 23:28:46.627: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/27 23:28:46.629: [sbi] INFO: [f35ebdba-9be8-41f0-b031-81b4b1ffd913] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+09/27 23:41:49.591: [core] ERROR: epoll failed (4:Interrupted system call) (../lib/core/ogs-epoll.c:216)
+09/28 08:44:50.538: [core] ERROR: epoll failed (4:Interrupted system call) (../lib/core/ogs-epoll.c:216)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/28 08:54:42.068: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/28 08:54:42.068: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/28 08:54:42.069: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/28 08:54:42.069: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/28 08:54:42.069: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/28 08:54:42.071: [sbi] INFO: [0263fdb2-9c38-41f0-92e8-bfd3dca75822] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/28 09:07:11.940: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/28 09:07:11.940: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/28 09:07:11.943: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/28 09:07:11.943: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/28 09:07:11.943: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/28 09:07:11.946: [sbi] INFO: [c15998a2-9c39-41f0-9b0b-d1b83cf0db25] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/28 09:21:30.480: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/28 09:21:30.480: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/28 09:21:30.483: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/28 09:21:30.483: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/28 09:21:30.484: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/28 09:21:30.486: [sbi] INFO: [c1146a78-9c3b-41f0-aded-1d0878ed850c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/28 09:27:58.748: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/28 09:27:58.748: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/28 09:27:58.752: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/28 09:27:58.752: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/28 09:27:58.752: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/28 09:27:58.755: [sbi] INFO: [a88189e0-9c3c-41f0-af23-d768bcb001f4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/28 09:33:23.894: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/28 09:33:23.894: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/28 09:33:23.898: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/28 09:33:23.898: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/28 09:33:23.898: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/28 09:33:23.901: [sbi] INFO: [6a4edf1e-9c3d-41f0-a679-45f193add7e5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/29 15:58:04.026: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/29 15:58:04.026: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/29 15:58:04.027: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/29 15:58:04.028: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/29 15:58:04.028: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/29 15:58:04.029: [sbi] INFO: [518cf95c-9d3c-41f0-8585-dfda1d7aca31] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/29 16:04:18.742: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/29 16:04:18.742: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/29 16:04:18.743: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/29 16:04:18.743: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/29 16:04:18.743: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/29 16:04:18.746: [sbi] INFO: [30e60986-9d3d-41f0-811c-e570951e08d1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/29 17:11:49.106: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/29 17:11:49.106: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/29 17:11:49.108: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/29 17:11:49.108: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/29 17:11:49.108: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/29 17:11:49.109: [sbi] INFO: [9f1aac82-9d46-41f0-a3b6-ff954dd19125] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+09/29 17:15:35.784: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+09/29 17:15:35.784: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+09/29 17:15:35.785: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+09/29 17:15:35.785: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+09/29 17:15:35.785: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+09/29 17:15:35.787: [sbi] INFO: [2636e19a-9d47-41f0-ab4f-9f33adc88609] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/02 13:17:10.552: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/02 13:17:10.552: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/02 13:17:10.553: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/02 13:17:10.554: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/02 13:17:10.554: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/02 13:17:10.556: [sbi] INFO: [56defb48-9f81-41f0-b785-df554e7258b3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/02 13:28:00.420: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/02 13:28:00.420: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/02 13:28:00.421: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/02 13:28:00.421: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/02 13:28:00.421: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/02 13:28:00.423: [sbi] INFO: [da38f34e-9f82-41f0-8d5e-05252bd33b03] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/02 17:54:30.866: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/02 17:54:30.866: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/02 17:54:30.868: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/02 17:54:30.868: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/02 17:54:30.868: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/02 17:54:30.870: [sbi] INFO: [15456df8-9fa8-41f0-b0e6-b36951d91f9c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/02 17:59:30.893: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/02 17:59:30.893: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/02 17:59:30.895: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/02 17:59:30.895: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/02 17:59:30.895: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/02 17:59:30.897: [sbi] INFO: [c819f75a-9fa8-41f0-b3f3-113cdf351998] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 12:05:22.299: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 12:05:22.299: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 12:05:22.300: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 12:05:22.300: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 12:05:22.300: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 12:05:22.302: [sbi] INFO: [795d725c-a040-41f0-bb9c-23f7a53ed722] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 12:43:36.874: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 12:43:36.874: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 12:43:36.876: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 12:43:36.876: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 12:43:36.877: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 12:43:36.878: [sbi] INFO: [d109fe6c-a045-41f0-9253-7304e266b09d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 12:49:12.846: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 12:49:12.846: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 12:49:12.847: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 12:49:12.848: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 12:49:12.848: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 12:49:12.849: [sbi] INFO: [994b1dde-a046-41f0-bd97-e3762b3d941e] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 12:55:38.129: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 12:55:38.129: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 12:55:38.131: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 12:55:38.131: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 12:55:38.131: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 12:55:38.133: [sbi] INFO: [7ef0c0b4-a047-41f0-a9c5-fdfec214cb0d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 13:05:14.280: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 13:05:14.280: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 13:05:14.281: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 13:05:14.282: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 13:05:14.282: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 13:05:14.283: [sbi] INFO: [d65a4d56-a048-41f0-89d8-8d49ad6d8496] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 13:10:24.281: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 13:10:24.281: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 13:10:24.283: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 13:10:24.283: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 13:10:24.283: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 13:10:24.285: [sbi] INFO: [8f20d2b0-a049-41f0-8061-c1a0b99691a1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 15:22:19.735: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 15:22:19.735: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 15:22:19.737: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 15:22:19.737: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 15:22:19.737: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 15:22:19.739: [sbi] INFO: [fd1b3884-a05b-41f0-a6cf-6f7bbf40174c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 15:37:27.596: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 15:37:27.596: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 15:37:27.598: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 15:37:27.598: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 15:37:27.598: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 15:37:27.600: [sbi] INFO: [1a3bc94a-a05e-41f0-81f9-270d7da4da31] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 16:31:20.257: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 16:31:20.257: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 16:31:20.259: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 16:31:20.259: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 16:31:20.259: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 16:31:20.261: [sbi] INFO: [a10cc602-a065-41f0-b2b7-d72464f81bd4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 16:49:29.504: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 16:49:29.504: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 16:49:29.506: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 16:49:29.506: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 16:49:29.506: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 16:49:29.507: [sbi] INFO: [2a4a9b22-a068-41f0-9f49-4346f30fc385] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 16:57:29.424: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 16:57:29.424: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 16:57:29.426: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 16:57:29.426: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 16:57:29.426: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 16:57:29.427: [sbi] INFO: [48589ef6-a069-41f0-8e88-afa977513086] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/03 17:10:40.092: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/03 17:10:40.092: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/03 17:10:40.094: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/03 17:10:40.094: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/03 17:10:40.094: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/03 17:10:40.096: [sbi] INFO: [1f9ef4ea-a06b-41f0-931f-43cb93d22ce5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/06 11:11:35.473: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/06 11:11:35.473: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/06 11:11:35.475: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/06 11:11:35.475: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/06 11:11:35.475: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/06 11:11:35.477: [sbi] INFO: [75443b00-a294-41f0-bd67-b1867fdb9542] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/06 11:19:30.932: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/06 11:19:30.932: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/06 11:19:30.934: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/06 11:19:30.934: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/06 11:19:30.934: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/06 11:19:30.936: [sbi] INFO: [90a98250-a295-41f0-8344-d18cc55aeda5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/06 11:31:13.488: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/06 11:31:13.488: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/06 11:31:13.489: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/06 11:31:13.490: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/06 11:31:13.490: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/06 11:31:13.491: [sbi] INFO: [336afd7e-a297-41f0-bebd-31bd897c7004] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/06 11:54:50.264: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/06 11:54:50.264: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/06 11:54:50.266: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/06 11:54:50.266: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/06 11:54:50.266: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/06 11:54:50.267: [sbi] INFO: [7fe1ea20-a29a-41f0-86e1-477b5ec3f959] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/06 12:10:24.149: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/06 12:10:24.149: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/06 12:10:24.151: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/06 12:10:24.151: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/06 12:10:24.151: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/06 12:10:24.153: [sbi] INFO: [ac858062-a29c-41f0-b2cd-af21276a165b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 16:05:27.703: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 16:05:27.703: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 16:05:27.705: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 16:05:27.705: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 16:05:27.705: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 16:05:27.707: [sbi] INFO: [ad4ed116-a386-41f0-b14b-116204ff2af4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 16:10:22.805: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 16:10:22.805: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 16:10:22.807: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 16:10:22.807: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 16:10:22.807: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 16:10:22.808: [sbi] INFO: [5d33bbdc-a387-41f0-bd84-434d5f699000] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 16:46:30.022: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 16:46:30.022: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 16:46:30.024: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 16:46:30.024: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 16:46:30.024: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 16:46:30.026: [sbi] INFO: [68f6da4e-a38c-41f0-95d7-cb60ed19afda] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 17:56:35.744: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 17:56:35.744: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 17:56:35.746: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 17:56:35.746: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 17:56:35.746: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 17:56:35.747: [sbi] INFO: [33c51250-a396-41f0-8cfe-7535be72616f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 18:23:53.930: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 18:23:53.930: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 18:23:53.931: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 18:23:53.932: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 18:23:53.932: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 18:23:53.933: [sbi] INFO: [04345ccc-a39a-41f0-aefe-df66ce749cf7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 18:28:10.313: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 18:28:10.313: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 18:28:10.315: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 18:28:10.315: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 18:28:10.315: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 18:28:10.316: [sbi] INFO: [9d055cda-a39a-41f0-bf66-e312dfac3896] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 19:09:48.289: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 19:09:48.289: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 19:09:48.291: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 19:09:48.291: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 19:09:48.291: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 19:09:48.293: [sbi] INFO: [6dee4c08-a3a0-41f0-97ca-c7938d86f506] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 19:20:02.533: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 19:20:02.533: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 19:20:02.534: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 19:20:02.535: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 19:20:02.535: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 19:20:02.536: [sbi] INFO: [dc0c6660-a3a1-41f0-b9e7-1f14d2806604] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 19:27:55.905: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 19:27:55.905: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 19:27:55.907: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 19:27:55.907: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 19:27:55.907: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 19:27:55.909: [sbi] INFO: [f6334ab2-a3a2-41f0-8149-8da4db2ce707] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/07 19:40:47.725: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/07 19:40:47.725: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/07 19:40:47.726: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/07 19:40:47.726: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/07 19:40:47.727: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/07 19:40:47.728: [sbi] INFO: [c23d97c4-a3a4-41f0-ba4c-5362d5dab184] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/08 11:28:45.148: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/08 11:28:45.148: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/08 11:28:45.150: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/08 11:28:45.150: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/08 11:28:45.150: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/08 11:28:45.152: [sbi] INFO: [2fd3b5d2-a429-41f0-8607-63a7ee025a97] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/08 12:32:23.522: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/08 12:32:23.522: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/08 12:32:23.524: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/08 12:32:23.524: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/08 12:32:23.524: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/08 12:32:23.525: [sbi] INFO: [13c1506c-a432-41f0-8731-d52c8756069d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:19:37.852: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:19:37.852: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:19:37.854: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:19:37.854: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:19:37.854: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:19:37.856: [sbi] INFO: [1406b82c-a4f1-41f0-8a67-79cdaaeb2d09] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:22:55.064: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:22:55.064: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:22:55.065: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:22:55.065: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:22:55.066: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:22:55.067: [sbi] INFO: [8992c4a0-a4f1-41f0-a0b2-451bb9b36ca5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:31:56.561: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:31:56.561: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:31:56.562: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:31:56.563: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:31:56.563: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:31:56.564: [sbi] INFO: [cc54aae6-a4f2-41f0-a277-adb60555399b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:43:24.415: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:43:24.415: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:43:24.417: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:43:24.417: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:43:24.417: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:43:24.418: [sbi] INFO: [6652eeb8-a4f4-41f0-a27d-b12cd9c890ea] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:52:16.978: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:52:16.978: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:52:16.979: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:52:16.980: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:52:16.980: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:52:16.982: [sbi] INFO: [a3c18998-a4f5-41f0-a946-cbe5ef05a523] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 11:55:45.706: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 11:55:45.706: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 11:55:45.708: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 11:55:45.708: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 11:55:45.708: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 11:55:45.710: [sbi] INFO: [202af5e6-a4f6-41f0-834b-e3d24364544a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:08:20.660: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:08:20.660: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:08:20.662: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:08:20.662: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:08:20.662: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:08:20.664: [sbi] INFO: [e227cdf8-a4f7-41f0-8f29-2735cb3605d1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:13:23.661: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:13:23.661: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:13:23.663: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:13:23.663: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:13:23.663: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:13:23.665: [sbi] INFO: [96c21278-a4f8-41f0-8342-9fb170d9024a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:16:01.761: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:16:01.761: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:16:01.762: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:16:01.762: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:16:01.762: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:16:01.764: [sbi] INFO: [f4fe1e2c-a4f8-41f0-aec0-af8c2966e7ea] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:21:27.304: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:21:27.304: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:21:27.305: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:21:27.306: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:21:27.306: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:21:27.307: [sbi] INFO: [b708127a-a4f9-41f0-a10d-9b3417273d9e] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:29:05.373: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:29:05.373: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:29:05.374: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:29:05.374: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:29:05.374: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:29:05.375: [sbi] INFO: [c80fd106-a4fa-41f0-bccc-2dc1232ad46c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:39:24.075: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:39:24.075: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:39:24.077: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:39:24.077: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:39:24.077: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:39:24.078: [sbi] INFO: [38d658f0-a4fc-41f0-8abc-2bf4b66d644f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:44:12.389: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:44:12.389: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:44:12.391: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:44:12.391: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:44:12.391: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:44:12.393: [sbi] INFO: [e4af9b28-a4fc-41f0-90d3-bbe238b87aed] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:47:11.717: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:47:11.717: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:47:11.719: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:47:11.719: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:47:11.719: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:47:11.721: [sbi] INFO: [4f92dcfc-a4fd-41f0-99bb-cbe4ca3b88d8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:50:59.407: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:50:59.407: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:50:59.409: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:50:59.409: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:50:59.409: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:50:59.411: [sbi] INFO: [d7499bb8-a4fd-41f0-864e-3f01441f9cfe] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/09 12:59:32.104: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/09 12:59:32.104: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/09 12:59:32.106: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/09 12:59:32.106: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/09 12:59:32.106: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/09 12:59:32.107: [sbi] INFO: [08e0eee6-a4ff-41f0-aa2a-77381a1b80e4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 11:00:27.634: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 11:00:27.634: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 11:00:27.635: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 11:00:27.636: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 11:00:27.636: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 11:00:27.637: [sbi] INFO: [64ebc7b0-a9a5-41f0-bb25-7342b29e9d56] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 11:07:01.493: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 11:07:01.493: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 11:07:01.495: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 11:07:01.495: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 11:07:01.495: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 11:07:01.497: [sbi] INFO: [4fadf764-a9a6-41f0-998f-69a350c77548] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 11:11:31.517: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 11:11:31.517: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 11:11:31.518: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 11:11:31.518: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 11:11:31.518: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 11:11:31.519: [sbi] INFO: [f0a041fe-a9a6-41f0-98c8-c1d0162719dc] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 12:28:40.838: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 12:28:40.838: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 12:28:40.840: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 12:28:40.840: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 12:28:40.840: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 12:28:40.842: [sbi] INFO: [b7eaa542-a9b1-41f0-828a-f166a45965eb] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 12:46:09.725: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 12:46:09.725: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 12:46:09.727: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 12:46:09.727: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 12:46:09.727: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 12:46:09.728: [sbi] INFO: [291a1f3e-a9b4-41f0-b8c5-49bde26a279a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/15 12:52:33.776: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/15 12:52:33.776: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/15 12:52:33.777: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/15 12:52:33.777: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/15 12:52:33.778: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/15 12:52:33.779: [sbi] INFO: [0e039774-a9b5-41f0-897a-ddb80da64f29] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/16 17:20:40.251: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/16 17:20:40.251: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/16 17:20:40.252: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/16 17:20:40.253: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/16 17:20:40.253: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/16 17:20:40.254: [sbi] INFO: [acb6a4c6-aaa3-41f0-b1ce-413fd66b7922] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/16 17:27:56.838: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/16 17:27:56.838: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/16 17:27:56.840: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/16 17:27:56.840: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/16 17:27:56.840: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/16 17:27:56.841: [sbi] INFO: [b0f08f60-aaa4-41f0-8d32-8b4082b9904f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/16 17:30:29.382: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/16 17:30:29.382: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/16 17:30:29.384: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/16 17:30:29.384: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/16 17:30:29.384: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/16 17:30:29.385: [sbi] INFO: [0bdced42-aaa5-41f0-b1cb-e95b91e0b754] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/16 17:36:19.321: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/16 17:36:19.321: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/16 17:36:19.323: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/16 17:36:19.323: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/16 17:36:19.323: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/16 17:36:19.325: [sbi] INFO: [dc71752c-aaa5-41f0-88ae-49837e0358f4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/17 10:53:27.054: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/17 10:53:27.054: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/17 10:53:27.056: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/17 10:53:27.056: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/17 10:53:27.056: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/17 10:53:27.057: [sbi] INFO: [bf0fedce-ab36-41f0-891b-d74d54db9461] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/17 11:20:54.039: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/17 11:20:54.039: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/17 11:20:54.041: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/17 11:20:54.041: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/17 11:20:54.041: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/17 11:20:54.043: [sbi] INFO: [94bdebe4-ab3a-41f0-93bd-955419ad1798] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/17 11:25:26.031: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/17 11:25:26.031: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/17 11:25:26.032: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/17 11:25:26.033: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/17 11:25:26.033: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/17 11:25:26.035: [sbi] INFO: [36dc8566-ab3b-41f0-86b5-abaf3a88fe98] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/17 11:28:46.815: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/17 11:28:46.815: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/17 11:28:46.817: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/17 11:28:46.817: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/17 11:28:46.817: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/17 11:28:46.819: [sbi] INFO: [ae89c362-ab3b-41f0-9ad2-196948960fac] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/17 11:35:49.305: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/17 11:35:49.305: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/17 11:35:49.307: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/17 11:35:49.307: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/17 11:35:49.307: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/17 11:35:49.309: [sbi] INFO: [aa5cb64a-ab3c-41f0-af23-fd23281e234d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 16:22:51.945: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 16:22:51.945: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 16:22:52.001: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 16:22:52.002: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 16:22:52.003: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 16:22:52.007: [sbi] INFO: [ee4c4c0c-ac2d-41f0-bcf6-11a3c44ccb5d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 16:26:53.275: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 16:26:53.275: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 16:26:53.678: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 16:26:53.687: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 16:26:53.693: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 16:26:53.813: [sbi] INFO: [7e51e212-ac2e-41f0-b369-0f385e9a00f7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 16:55:46.254: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 16:55:46.254: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 16:55:46.298: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 16:55:46.300: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 16:55:46.311: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 16:55:46.357: [sbi] INFO: [8710c536-ac32-41f0-9808-77a4560e81c3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 17:25:16.505: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 17:25:16.505: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 17:25:16.519: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 17:25:16.520: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 17:25:16.527: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 17:25:16.530: [sbi] INFO: [a6340776-ac36-41f0-921e-97b287a0dafd] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 17:35:43.706: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 17:35:43.706: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 17:35:43.708: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 17:35:43.708: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 17:35:43.718: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 17:35:43.731: [sbi] INFO: [1c0a7506-ac38-41f0-a2f3-61a8673f568b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 17:45:42.886: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 17:45:42.886: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 17:45:42.888: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 17:45:42.888: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 17:45:42.901: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 17:45:42.903: [sbi] INFO: [812e0dac-ac39-41f0-8bef-3fa4afeae501] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 17:54:01.531: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 17:54:01.531: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 17:54:01.532: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 17:54:01.533: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 17:54:01.538: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 17:54:01.551: [sbi] INFO: [aa653a50-ac3a-41f0-b049-c1c4c44ef501] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:00:45.048: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:00:45.048: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:00:45.051: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:00:45.051: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:00:45.053: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:00:45.054: [sbi] INFO: [9ae915b4-ac3b-41f0-b66e-5d9a072c39dc] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:09:10.083: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:09:10.083: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:09:10.150: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:09:10.150: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:09:10.156: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:09:10.159: [sbi] INFO: [c7f72c66-ac3c-41f0-a9ed-29107f76f881] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:11:01.182: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:11:01.182: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:11:01.184: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:11:01.184: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:11:01.187: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:11:01.190: [sbi] INFO: [0a27af34-ac3d-41f0-9841-1d98c779efba] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:20:15.852: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:20:15.852: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:20:15.891: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:20:15.891: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:20:15.892: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:20:15.893: [sbi] INFO: [54c93d22-ac3e-41f0-9b2b-f53e2e49c7d3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:26:45.714: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:26:45.714: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:26:45.716: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:26:45.716: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:26:45.730: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:26:45.733: [sbi] INFO: [3d23d8ca-ac3f-41f0-a0d0-25c36a460c77] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:29:52.533: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:29:52.533: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:29:52.544: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:29:52.547: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:29:52.547: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:29:52.549: [sbi] INFO: [ac7f8db8-ac3f-41f0-87a5-f3551b3b4bad] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:31:35.476: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:31:35.476: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:31:35.478: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:31:35.478: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:31:35.479: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:31:35.480: [sbi] INFO: [e9da0210-ac3f-41f0-902b-cdcc8ddf6620] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:47:08.628: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:47:08.628: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:47:08.631: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:47:08.631: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:47:08.648: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:47:08.656: [sbi] INFO: [160ddf26-ac42-41f0-ba04-21b51f991a65] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 18:52:46.911: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 18:52:46.911: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 18:52:46.917: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 18:52:46.917: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 18:52:46.931: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 18:52:46.957: [sbi] INFO: [dfb02e1a-ac42-41f0-ab7f-eda9285c0dce] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:03:42.679: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:03:42.679: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:03:42.685: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:03:42.685: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:03:42.685: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:03:42.695: [sbi] INFO: [668de28c-ac44-41f0-ab7b-9f282b00b290] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:16:16.773: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:16:16.773: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:16:16.775: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:16:16.776: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:16:16.790: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:16:16.795: [sbi] INFO: [280789ee-ac46-41f0-894d-23f6418593c5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:22:43.493: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:22:43.493: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:22:43.495: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:22:43.495: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:22:43.505: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:22:43.519: [sbi] INFO: [0e883ea4-ac47-41f0-8846-113b77631389] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:25:40.977: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:25:40.977: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:25:41.157: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:25:41.157: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:25:41.158: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:25:41.160: [sbi] INFO: [785fe41c-ac47-41f0-b608-7b3644638315] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:29:35.395: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:29:35.395: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:29:35.412: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:29:35.412: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:29:35.413: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:29:35.415: [sbi] INFO: [040d94f0-ac48-41f0-b534-0f9b877ed3ae] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:33:02.246: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:33:02.246: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:33:02.248: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:33:02.248: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:33:02.255: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:33:02.257: [sbi] INFO: [7f56741a-ac48-41f0-a4c1-cb80b36ad8fc] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:36:12.598: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:36:12.598: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:36:12.600: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:36:12.600: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:36:12.601: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:36:12.605: [sbi] INFO: [f0cbe9f4-ac48-41f0-994c-07107d7ee3e6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:40:53.036: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:40:53.036: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:40:53.039: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:40:53.040: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:40:53.055: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:40:53.058: [sbi] INFO: [97f33f84-ac49-41f0-a6ca-af77d230ac43] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:50:49.613: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:50:49.613: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:50:49.615: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:50:49.615: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:50:49.616: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:50:49.627: [sbi] INFO: [fb89c6de-ac4a-41f0-ad85-1dc939df60c1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 19:55:09.448: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 19:55:09.448: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 19:55:09.450: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 19:55:09.450: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 19:55:09.452: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 19:55:09.455: [sbi] INFO: [96696150-ac4b-41f0-b566-cf778f6d14c8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 20:04:24.906: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 20:04:24.906: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 20:04:24.908: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 20:04:24.908: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 20:04:24.936: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 20:04:24.937: [sbi] INFO: [e17d9e26-ac4c-41f0-9ad3-c1e6481722d4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/18 20:09:56.149: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/18 20:09:56.149: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/18 20:09:56.151: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/18 20:09:56.151: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/18 20:09:56.158: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/18 20:09:56.160: [sbi] INFO: [a6ed3d24-ac4d-41f0-9a1a-2d57ac3e81ef] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 09:10:45.604: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 09:10:45.605: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 09:10:45.606: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 09:10:45.606: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 09:10:45.607: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 09:10:45.614: [sbi] INFO: [bb60d0a0-acba-41f0-b4d0-8511d7adaa05] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 09:17:34.418: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 09:17:34.418: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 09:17:34.419: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 09:17:34.420: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 09:17:34.443: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 09:17:34.444: [sbi] INFO: [af0cc9f2-acbb-41f0-8e67-e3a4c7edbdd6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 09:30:42.265: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 09:30:42.265: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 09:30:42.267: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 09:30:42.267: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 09:30:42.268: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 09:30:42.269: [sbi] INFO: [84a4bc22-acbd-41f0-ad65-31b07b440ece] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 09:38:30.120: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 09:38:30.120: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 09:38:30.123: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 09:38:30.123: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 09:38:30.129: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 09:38:30.132: [sbi] INFO: [9b81df28-acbe-41f0-84a7-39151fe01823] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 09:56:26.698: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 09:56:26.698: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 09:56:26.700: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 09:56:26.700: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 09:56:26.716: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 09:56:26.748: [sbi] INFO: [1d328b88-acc1-41f0-9d50-5bb71aeb9fb6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 10:06:37.527: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 10:06:37.527: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 10:06:37.529: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 10:06:37.529: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 10:06:37.534: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 10:06:37.565: [sbi] INFO: [8947a848-acc2-41f0-b52d-f933eec3afe9] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 10:12:38.029: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 10:12:38.029: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 10:12:38.031: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 10:12:38.031: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 10:12:38.036: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 10:12:38.042: [sbi] INFO: [6027e2f6-acc3-41f0-9ef1-253803859a99] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 10:35:11.849: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 10:35:11.849: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 10:35:12.103: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 10:35:12.103: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 10:35:12.105: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 10:35:12.135: [sbi] INFO: [872cc184-acc6-41f0-9eb4-c53aea212f38] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 10:43:05.919: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 10:43:05.919: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 10:43:05.921: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 10:43:05.922: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 10:43:05.932: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 10:43:05.945: [sbi] INFO: [a1a9d460-acc7-41f0-ba97-4d211977b141] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 10:56:50.937: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 10:56:50.937: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 10:56:50.943: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 10:56:50.944: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 10:56:50.949: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 10:56:50.950: [sbi] INFO: [8d6995ec-acc9-41f0-aaa7-eddf9f57765a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:01:35.566: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:01:35.566: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:01:35.568: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:01:35.568: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:01:35.570: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:01:35.572: [sbi] INFO: [37106a44-acca-41f0-9529-a954bae70ab5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:07:52.913: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:07:52.913: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:07:52.915: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:07:52.915: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:07:52.916: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:07:52.917: [sbi] INFO: [17fb05c8-accb-41f0-b24a-8390af8f47de] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:12:41.764: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:12:41.764: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:12:41.774: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:12:41.774: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:12:41.774: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:12:41.779: [sbi] INFO: [c4267d78-accb-41f0-9677-1326746bd372] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:32:25.483: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:32:25.484: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:32:25.485: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:32:25.486: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:32:25.486: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:32:25.487: [sbi] INFO: [85b37340-acce-41f0-8c5e-99c7a14b30c5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:44:28.723: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:44:28.723: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:44:28.725: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:44:28.725: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:44:28.726: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:44:28.729: [sbi] INFO: [34c91974-acd0-41f0-9071-553a525c67c5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 11:56:48.264: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 11:56:48.264: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 11:56:48.266: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 11:56:48.267: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 11:56:48.267: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 11:56:48.269: [sbi] INFO: [ed962310-acd1-41f0-8e70-cb232f7b2594] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 12:13:17.862: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 12:13:17.862: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 12:13:17.866: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 12:13:17.867: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 12:13:17.867: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 12:13:17.869: [sbi] INFO: [3b6ef290-acd4-41f0-b1b6-cb563317ac9d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 13:16:57.772: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 13:16:57.772: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 13:16:57.781: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 13:16:57.782: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 13:16:57.782: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 13:16:57.786: [sbi] INFO: [2046ee88-acdd-41f0-b982-2d5263f20eb8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 13:21:49.882: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 13:21:49.882: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 13:21:49.883: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 13:21:49.884: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 13:21:49.885: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 13:21:49.887: [sbi] INFO: [ce632130-acdd-41f0-9a21-c1d335c37309] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 16:32:28.867: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 16:32:28.867: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 16:32:28.903: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 16:32:28.904: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 16:32:28.904: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 16:32:28.915: [sbi] INFO: [70930316-acf8-41f0-b10b-ab9403ae08e1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/19 16:37:13.634: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/19 16:37:13.634: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/19 16:37:13.637: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/19 16:37:13.637: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/19 16:37:13.678: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/19 16:37:13.678: [sbi] INFO: [1a49ee38-acf9-41f0-b474-b9518d598b3e] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/20 09:45:19.355: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/20 09:45:19.355: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/20 09:45:19.408: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/20 09:45:19.408: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/20 09:45:19.412: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/20 09:45:19.418: [sbi] INFO: [b9dd0d92-ad88-41f0-b034-b39799298d01] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/20 09:52:29.269: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/20 09:52:29.269: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/20 09:52:29.271: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/20 09:52:29.271: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/20 09:52:29.272: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/20 09:52:29.273: [sbi] INFO: [ba1774e0-ad89-41f0-b14b-8507a9de8368] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/20 09:59:00.377: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/20 09:59:00.377: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/20 09:59:00.381: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/20 09:59:00.384: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/20 09:59:00.386: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/20 09:59:00.387: [sbi] INFO: [a335dd56-ad8a-41f0-b773-e1a2cb053307] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/20 10:32:52.421: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/20 10:32:52.421: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/20 10:32:52.422: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/20 10:32:52.423: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/20 10:32:52.425: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/20 10:32:52.432: [sbi] INFO: [5e6710d2-ad8f-41f0-92df-099b3d4d790f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/20 10:41:56.463: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/20 10:41:56.463: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/20 10:41:56.467: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/20 10:41:56.467: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/20 10:41:56.467: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/20 10:41:56.469: [sbi] INFO: [a2ad4828-ad90-41f0-855a-7566d667940d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/21 10:45:19.776: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/21 10:45:19.776: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/21 10:45:19.782: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/21 10:45:19.782: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/21 10:45:19.782: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/21 10:45:19.785: [sbi] INFO: [4646cbfc-ae5a-41f0-9e46-b18413b4749a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/21 10:49:48.878: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/21 10:49:48.878: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/21 10:49:48.880: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/21 10:49:48.880: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/21 10:49:48.881: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/21 10:49:48.882: [sbi] INFO: [e6abf8ba-ae5a-41f0-94fd-1317957ef1e9] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/21 10:59:10.200: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/21 10:59:10.200: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/21 10:59:10.202: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/21 10:59:10.202: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/21 10:59:10.203: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/21 10:59:10.205: [sbi] INFO: [353ee5a4-ae5c-41f0-b9f2-191114bed1c4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 09:08:48.026: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 09:08:48.026: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 09:08:48.510: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 09:08:49.255: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 09:08:49.261: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 09:08:49.288: [sbi] INFO: [54e8bbf4-b3d5-41f0-b3da-25a4bb269530] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 09:16:37.174: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 09:16:37.174: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 09:16:37.175: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 09:16:37.176: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 09:16:37.183: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 09:16:37.195: [sbi] INFO: [6c6a2d3e-b3d6-41f0-86d4-15f403fb2a20] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 09:21:34.155: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 09:21:34.155: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 09:21:34.157: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 09:21:34.157: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 09:21:34.157: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 09:21:34.159: [sbi] INFO: [1d6deaf8-b3d7-41f0-8032-efef400969f5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 09:56:13.858: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 09:56:13.858: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 09:56:13.860: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 09:56:13.860: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 09:56:13.892: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 09:56:13.893: [sbi] INFO: [f5077566-b3db-41f0-8136-6dc991a9fc9e] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 10:03:25.896: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 10:03:25.896: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 10:03:25.906: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 10:03:25.907: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 10:03:25.907: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 10:03:25.912: [sbi] INFO: [f68c67d8-b3dc-41f0-b50d-01780a7761c1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+10/28 10:05:57.134: [sbi] ERROR: [f68c67d8-b3dc-41f0-b50d-01780a7761c1:BSF] No heartbeat (../lib/sbi/nf-sm.c:307)
+10/28 10:05:57.134: [sbi] INFO: [f68c67d8-b3dc-41f0-b50d-01780a7761c1] NF de-registered (../lib/sbi/nf-sm.c:240)
+10/28 10:05:57.420: [sbi] ERROR: [f68c67d8-b3dc-41f0-b50d-01780a7761c1] HTTP Response Status Code [404] (../lib/sbi/nf-sm.c:151)
+10/28 10:05:59.422: [sbi] WARNING: [f68c67d8-b3dc-41f0-b50d-01780a7761c1] Retry to registration with NRF (../lib/sbi/nf-sm.c:402)
+10/28 10:05:59.423: [sbi] INFO: [f68c67d8-b3dc-41f0-b50d-01780a7761c1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 10:10:41.643: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 10:10:41.643: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 10:10:41.644: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 10:10:41.645: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 10:10:41.645: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 10:10:41.647: [sbi] INFO: [fa44e1f6-b3dd-41f0-99a6-29a68f9bd7ae] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 10:16:45.910: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 10:16:45.910: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 10:16:45.912: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 10:16:45.912: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 10:16:45.928: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 10:16:45.937: [sbi] INFO: [d363b322-b3de-41f0-9d47-ed05021743bc] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 10:37:11.670: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 10:37:11.670: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 10:37:11.672: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 10:37:11.672: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 10:37:11.676: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 10:37:11.689: [sbi] INFO: [adffd6d0-b3e1-41f0-b89c-e14db3e05a3f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 10:55:05.688: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 10:55:05.688: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 10:55:05.700: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 10:55:05.700: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 10:55:05.707: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 10:55:05.710: [sbi] INFO: [2e2a05fe-b3e4-41f0-8fac-3979909f7b5c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:08:44.193: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:08:44.193: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:08:44.195: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:08:44.195: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:08:44.198: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:08:44.200: [sbi] INFO: [1607eeb2-b3e6-41f0-a541-25f545e69039] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:18:01.474: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:18:01.474: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:18:01.504: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:18:01.504: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:18:01.506: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:18:01.513: [sbi] INFO: [623292be-b3e7-41f0-8dd2-e1832c83122d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:26:12.391: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:26:12.391: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:26:12.394: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:26:12.394: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:26:12.395: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:26:12.419: [sbi] INFO: [86ce5e72-b3e8-41f0-bac5-a317bee2fba5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:35:06.927: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:35:06.928: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:35:06.931: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:35:06.932: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:35:06.932: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:35:06.934: [sbi] INFO: [c56a4b2c-b3e9-41f0-8bc6-21e347c3ed79] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:40:26.949: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:40:26.949: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:40:26.952: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:40:26.952: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:40:26.956: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:40:26.959: [sbi] INFO: [8429856e-b3ea-41f0-b2f4-85feea4165d5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 11:53:37.656: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 11:53:37.656: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 11:53:37.657: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 11:53:37.658: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 11:53:37.658: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 11:53:37.660: [sbi] INFO: [5b75ad4e-b3ec-41f0-b2c5-937c2af573dd] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:05:28.172: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:05:28.172: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:05:28.174: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:05:28.174: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:05:28.177: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:05:28.186: [sbi] INFO: [02f5dad4-b3ee-41f0-807c-a5867c1d185d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:12:47.176: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:12:47.176: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:12:47.191: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:12:47.191: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:12:47.192: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:12:47.194: [sbi] INFO: [08a0952c-b3ef-41f0-93da-d917e0f2b8d2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:20:50.331: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:20:50.331: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:20:50.332: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:20:50.333: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:20:50.333: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:20:50.335: [sbi] INFO: [289c1a8a-b3f0-41f0-9e27-e11dcc9d487a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:30:39.110: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:30:39.110: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:30:39.112: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:30:39.112: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:30:39.113: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:30:39.117: [sbi] INFO: [878cbb8e-b3f1-41f0-a0af-f9ff911e58f7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:52:47.955: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:52:47.956: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:52:47.959: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:52:47.959: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:52:47.960: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:52:47.965: [sbi] INFO: [9f9a8596-b3f4-41f0-803b-0d64ab0e87f5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 12:58:58.973: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 12:58:58.973: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 12:58:58.978: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 12:58:58.978: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 12:58:58.979: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 12:58:58.994: [sbi] INFO: [7cbf2e18-b3f5-41f0-8467-1dc0fb1b4281] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 13:12:09.180: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 13:12:09.180: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 13:12:09.181: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 13:12:09.181: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 13:12:09.201: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 13:12:09.203: [sbi] INFO: [53bf28f4-b3f7-41f0-acd4-97f433d48b16] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 15:52:51.796: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 15:52:51.796: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 15:52:51.797: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 15:52:51.798: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 15:52:51.798: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 15:52:51.799: [sbi] INFO: [c731a18e-b40d-41f0-a32f-c1b570fd50be] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 15:56:13.754: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 15:56:13.754: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 15:56:13.756: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 15:56:13.756: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 15:56:13.756: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 15:56:13.758: [sbi] INFO: [3f920b78-b40e-41f0-8331-a5e25304d87b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 15:59:05.451: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 15:59:05.451: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 15:59:05.452: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 15:59:05.452: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 15:59:05.452: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 15:59:05.453: [sbi] INFO: [a5e8d0d2-b40e-41f0-b738-d977c7e82b9d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 16:25:09.970: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 16:25:09.970: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 16:25:09.971: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 16:25:09.971: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 16:25:09.971: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 16:25:09.973: [sbi] INFO: [4a6f739c-b412-41f0-84d9-75aaaec12e1a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 16:59:02.867: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 16:59:02.867: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 16:59:02.868: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 16:59:02.868: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 16:59:02.868: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 16:59:02.870: [sbi] INFO: [0622e4ee-b417-41f0-825d-253d9ef500b7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 17:25:28.976: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 17:25:28.976: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 17:25:28.977: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 17:25:28.977: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 17:25:28.977: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 17:25:28.978: [sbi] INFO: [b787ea88-b41a-41f0-bd54-8d363d9ac507] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/28 17:35:02.616: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/28 17:35:02.616: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/28 17:35:02.617: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/28 17:35:02.618: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/28 17:35:02.618: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/28 17:35:02.619: [sbi] INFO: [0d72816e-b41c-41f0-a0e5-3f9c4cfa07b8] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/29 10:00:01.790: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/29 10:00:01.790: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/29 10:00:01.792: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/29 10:00:01.792: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/29 10:00:01.792: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/29 10:00:01.793: [sbi] INFO: [a74cd8b4-b4a5-41f0-b3f7-552728bfb34a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/29 10:03:41.748: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/29 10:03:41.748: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/29 10:03:41.749: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/29 10:03:41.749: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/29 10:03:41.749: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/29 10:03:41.750: [sbi] INFO: [2a67b19c-b4a6-41f0-8573-09c8ce1cf756] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/29 10:06:40.412: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/29 10:06:40.412: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/29 10:06:40.414: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/29 10:06:40.414: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/29 10:06:40.414: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/29 10:06:40.415: [sbi] INFO: [94e5baaa-b4a6-41f0-8aa9-c370f22b9ae9] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/29 10:36:33.391: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/29 10:36:33.391: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/29 10:36:33.392: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/29 10:36:33.393: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/29 10:36:33.393: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/29 10:36:33.394: [sbi] INFO: [c19893c0-b4aa-41f0-923b-8733b90f8698] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+10/29 10:41:38.627: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+10/29 10:41:38.627: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+10/29 10:41:38.628: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+10/29 10:41:38.629: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+10/29 10:41:38.629: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+10/29 10:41:38.630: [sbi] INFO: [7787e6fe-b4ab-41f0-bf55-81761b9e0c32] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 12:19:28.859: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 12:19:28.859: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 12:19:28.860: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 12:19:28.860: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 12:19:28.860: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 12:19:28.861: [sbi] INFO: [058db0fe-0e4e-41f1-8686-cd08a3add804] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 12:24:04.267: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 12:24:04.267: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 12:24:04.269: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 12:24:04.269: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 12:24:04.269: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 12:24:04.270: [sbi] INFO: [a9b5b19a-0e4e-41f1-915d-6d00a5306772] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 12:29:36.450: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 12:29:36.450: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 12:29:36.452: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 12:29:36.452: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 12:29:36.452: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 12:29:36.454: [sbi] INFO: [6fb4ccc8-0e4f-41f1-b108-e5e9aecfb39b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 12:54:21.509: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 12:54:21.509: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 12:54:21.511: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 12:54:21.511: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 12:54:21.512: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 12:54:21.513: [sbi] INFO: [e4dede5a-0e52-41f1-bba3-1f6faedd28a5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 15:12:37.401: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 15:12:37.401: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 15:12:37.403: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 15:12:37.403: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 15:12:37.403: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 15:12:37.405: [sbi] INFO: [359b79d0-0e66-41f1-8c09-9b07b878883f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 15:41:04.678: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 15:41:04.679: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 15:41:04.680: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 15:41:04.680: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 15:41:04.680: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 15:41:04.682: [sbi] INFO: [2f395658-0e6a-41f1-88fa-cfd69ddd2abb] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 16:16:46.672: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 16:16:46.672: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 16:16:46.673: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 16:16:46.674: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 16:16:46.674: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 16:16:46.675: [sbi] INFO: [2bf390a8-0e6f-41f1-a297-af8f2b0a2660] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 16:30:25.338: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 16:30:25.338: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 16:30:25.340: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 16:30:25.340: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 16:30:25.341: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 16:30:25.342: [sbi] INFO: [13ea33d4-0e71-41f1-b29e-ffcb781afb0a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 16:35:21.012: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 16:35:21.012: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 16:35:21.014: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 16:35:21.014: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 16:35:21.014: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 16:35:21.015: [sbi] INFO: [c4266844-0e71-41f1-8fb7-f901887da7ec] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 16:41:01.467: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 16:41:01.467: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 16:41:01.469: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 16:41:01.469: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 16:41:01.469: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 16:41:01.471: [sbi] INFO: [8f13be94-0e72-41f1-99e1-09d8d8d065c7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 17:04:21.296: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 17:04:21.296: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 17:04:21.297: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 17:04:21.297: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 17:04:21.298: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 17:04:21.299: [sbi] INFO: [d1709c50-0e75-41f1-a7d1-ef20796459e3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 17:29:45.724: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 17:29:45.724: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 17:29:45.725: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 17:29:45.726: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 17:29:45.726: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 17:29:45.727: [sbi] INFO: [5e11e300-0e79-41f1-a82f-ef3dccfb6948] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/20 17:58:10.734: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/20 17:58:10.734: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/20 17:58:10.736: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/20 17:58:10.736: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/20 17:58:10.736: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/20 17:58:10.738: [sbi] INFO: [5655d8b6-0e7d-41f1-b32a-a39ba4860222] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 09:50:44.655: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 09:50:44.655: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 09:50:44.657: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 09:50:44.657: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 09:50:44.657: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 09:50:44.658: [sbi] INFO: [bd8d9384-1094-41f1-b8ce-fd77b6a2027b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 10:17:13.567: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 10:17:13.567: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 10:17:13.568: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 10:17:13.569: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 10:17:13.569: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 10:17:13.570: [sbi] INFO: [709e3b88-1098-41f1-a87e-3bcd17508b52] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 10:49:37.560: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 10:49:37.560: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 10:49:37.561: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 10:49:37.562: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 10:49:37.562: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 10:49:37.563: [sbi] INFO: [f7540370-109c-41f1-ae51-6b4ea0d45e7c] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 10:57:02.951: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 10:57:02.951: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 10:57:02.953: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 10:57:02.953: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 10:57:02.953: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 10:57:02.954: [sbi] INFO: [00cd55ae-109e-41f1-8bed-0ff92e58e97a] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 11:36:56.893: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 11:36:56.893: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 11:36:56.895: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 11:36:56.895: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 11:36:56.895: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 11:36:56.896: [sbi] INFO: [93b3ef72-10a3-41f1-a50e-8f16a23d8de5] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 11:51:37.408: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 11:51:37.408: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 11:51:37.410: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 11:51:37.410: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 11:51:37.410: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 11:51:37.411: [sbi] INFO: [a087d0ea-10a5-41f1-ac78-630f116e83e3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 12:33:47.101: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 12:33:47.101: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 12:33:47.103: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 12:33:47.103: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 12:33:47.103: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 12:33:47.104: [sbi] INFO: [8458601e-10ab-41f1-b7b7-fb22cabdf4a2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 12:38:17.273: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 12:38:17.273: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 12:38:17.275: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 12:38:17.275: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 12:38:17.275: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 12:38:17.277: [sbi] INFO: [2561653c-10ac-41f1-b138-dd652eb9e963] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 12:42:06.255: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 12:42:06.255: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 12:42:06.257: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 12:42:06.257: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 12:42:06.257: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 12:42:06.258: [sbi] INFO: [addd374c-10ac-41f1-826a-f5b900414fc7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 12:43:52.311: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 12:43:52.311: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 12:43:52.313: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 12:43:52.313: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 12:43:52.313: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 12:43:52.314: [sbi] INFO: [ed1410ca-10ac-41f1-b0c9-29767ab2a73b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 13:04:07.464: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 13:04:07.464: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 13:04:07.466: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 13:04:07.466: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 13:04:07.466: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 13:04:07.467: [sbi] INFO: [c15dc04a-10af-41f1-87f2-159856082083] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 14:53:45.385: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 14:53:45.385: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 14:53:45.386: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 14:53:45.386: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 14:53:45.387: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 14:53:45.388: [sbi] INFO: [121cb806-10bf-41f1-9f95-5f7d64930e56] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+02/23 15:29:46.817: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+02/23 15:29:46.817: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+02/23 15:29:46.818: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+02/23 15:29:46.819: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+02/23 15:29:46.819: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+02/23 15:29:46.820: [sbi] INFO: [1a6d1276-10c4-41f1-a75c-b7493f708118] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 15:15:27.242: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 15:15:27.242: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 15:15:27.244: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 15:15:27.244: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 15:15:27.244: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 15:15:27.246: [sbi] INFO: [42f8a7cc-1642-41f1-8368-632c85d94750] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 15:19:11.454: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 15:19:11.454: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 15:19:11.456: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 15:19:11.456: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 15:19:11.456: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 15:19:11.457: [sbi] INFO: [c89cb972-1642-41f1-a64c-27f21c439916] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 15:22:49.925: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 15:22:49.925: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 15:22:49.926: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 15:22:49.927: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 15:22:49.927: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 15:22:49.928: [sbi] INFO: [4ad4ab20-1643-41f1-a43f-bdab525e20f7] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 16:11:17.351: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 16:11:17.351: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 16:11:17.352: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 16:11:17.352: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 16:11:17.352: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 16:11:17.354: [sbi] INFO: [0fcaa14a-164a-41f1-b44b-3983dcfecd3b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 16:14:03.898: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 16:14:03.898: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 16:14:03.900: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 16:14:03.900: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 16:14:03.900: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 16:14:03.901: [sbi] INFO: [730fc410-164a-41f1-a761-cffabd11acd3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 16:20:18.026: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 16:20:18.026: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 16:20:18.028: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 16:20:18.028: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 16:20:18.028: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 16:20:18.030: [sbi] INFO: [520f4122-164b-41f1-b1d3-17b9c08f2f59] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/02 16:29:34.106: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/02 16:29:34.106: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/02 16:29:34.108: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/02 16:29:34.108: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/02 16:29:34.108: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/02 16:29:34.109: [sbi] INFO: [9d824162-164c-41f1-a1f8-470ada97aca2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 09:58:15.121: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 09:58:15.121: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 09:58:15.122: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 09:58:15.123: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 09:58:15.123: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 09:58:15.124: [sbi] INFO: [47c4e83a-17a8-41f1-829d-6722469fcf9e] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 10:01:32.736: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 10:01:32.736: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 10:01:32.738: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 10:01:32.738: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 10:01:32.739: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 10:01:32.740: [sbi] INFO: [bd8eae48-17a8-41f1-b684-57a4df85790f] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 10:38:54.315: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 10:38:54.315: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 10:38:54.317: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 10:38:54.317: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 10:38:54.317: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 10:38:54.319: [sbi] INFO: [f5a46a66-17ad-41f1-b79e-9fbab523e934] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 10:50:59.750: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 10:50:59.750: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 10:50:59.752: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 10:50:59.752: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 10:50:59.752: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 10:50:59.753: [sbi] INFO: [a6090366-17af-41f1-bc50-23681c320802] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:06:11.334: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:06:11.334: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:06:11.335: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:06:11.335: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:06:11.336: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:06:11.337: [sbi] INFO: [c5619fbe-17b1-41f1-b920-d19f128bab24] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:09:35.679: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:09:35.679: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:09:35.680: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:09:35.680: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:09:35.681: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:09:35.682: [sbi] INFO: [3f2e3366-17b2-41f1-b9e6-792506b6fb8d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:12:33.183: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:12:33.183: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:12:33.185: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:12:33.185: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:12:33.185: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:12:33.186: [sbi] INFO: [a8fb349c-17b2-41f1-b5cc-73d6ce1d5f89] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:18:39.603: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:18:39.603: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:18:39.605: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:18:39.605: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:18:39.605: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:18:39.607: [sbi] INFO: [83627cda-17b3-41f1-8408-95d903fcadd4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:25:50.278: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:25:50.278: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:25:50.280: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:25:50.280: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:25:50.280: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:25:50.282: [sbi] INFO: [84165290-17b4-41f1-80b9-89022a5b58eb] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:33:31.513: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:33:31.513: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:33:31.514: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:33:31.515: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:33:31.515: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:33:31.516: [sbi] INFO: [97011e8e-17b5-41f1-8570-d95927ce2222] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:45:22.104: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:45:22.104: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:45:22.105: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:45:22.105: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:45:22.106: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:45:22.107: [sbi] INFO: [3e8cab40-17b7-41f1-b226-85c8c02f12b2] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 11:58:29.793: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 11:58:29.793: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 11:58:29.795: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 11:58:29.795: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 11:58:29.795: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 11:58:29.797: [sbi] INFO: [140c9b80-17b9-41f1-b752-b31269d7bdaa] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 12:07:23.658: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 12:07:23.658: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 12:07:23.659: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 12:07:23.660: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 12:07:23.660: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 12:07:23.661: [sbi] INFO: [5241d482-17ba-41f1-b421-05b4443bab76] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 12:16:57.238: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 12:16:57.238: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 12:16:57.240: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 12:16:57.240: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 12:16:57.240: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 12:16:57.241: [sbi] INFO: [a82337e6-17bb-41f1-849f-396425ca486d] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 12:20:19.059: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 12:20:19.059: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 12:20:19.061: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 12:20:19.061: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 12:20:19.061: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 12:20:19.062: [sbi] INFO: [206ea2b2-17bc-41f1-adfe-a189dfa29bf6] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 12:35:55.354: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 12:35:55.354: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 12:35:55.356: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 12:35:55.356: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 12:35:55.356: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 12:35:55.357: [sbi] INFO: [4e81f5e4-17be-41f1-96fa-ef23592fc4e1] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+03/04 12:50:24.058: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+03/04 12:50:24.058: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+03/04 12:50:24.060: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+03/04 12:50:24.060: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+03/04 12:50:24.060: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+03/04 12:50:24.062: [sbi] INFO: [544bb580-17c0-41f1-9fb0-edfe8205307b] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 16:33:01.304: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 16:33:01.304: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 16:33:01.306: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 16:33:01.307: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 16:33:01.307: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 16:33:01.309: [sbi] INFO: [f9cf4b2e-506a-41f1-8697-7756b10fb160] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 16:40:14.694: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 16:40:14.694: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 16:40:14.696: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 16:40:14.696: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 16:40:14.697: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 16:40:14.699: [sbi] INFO: [fc2152ea-506b-41f1-a146-83cb31028323] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 16:47:12.711: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 16:47:12.711: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 16:47:12.714: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 16:47:12.714: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 16:47:12.714: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 16:47:12.716: [sbi] INFO: [f549c280-506c-41f1-b0dd-e3aaf39b28de] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 16:53:50.210: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 16:53:50.210: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 16:53:50.212: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 16:53:50.212: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 16:53:50.213: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 16:53:50.220: [sbi] INFO: [e2373546-506d-41f1-bb8e-ad74327821a4] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 17:04:03.511: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 17:04:03.511: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 17:04:03.513: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 17:04:03.513: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 17:04:03.514: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 17:04:03.517: [sbi] INFO: [4fc58d00-506f-41f1-8fb1-ef6a8aa6ed20] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+Open5GS daemon v2.6.4-105-g0abfb20
+
+05/15 17:12:57.294: [app] INFO: Configuration: '/open5gs/install/etc/open5gs/bsf.yaml' (../lib/app/ogs-init.c:126)
+05/15 17:12:57.294: [app] INFO: File Logging: '/open5gs/install/var/log/open5gs/bsf.log' (../lib/app/ogs-init.c:129)
+05/15 17:12:57.295: [sbi] INFO: NF Service [nbsf-management] (../lib/sbi/context.c:1438)
+05/15 17:12:57.296: [sbi] INFO: nghttp2_server() [http://172.22.0.13]:7777 (../lib/sbi/nghttp2-server.c:395)
+05/15 17:12:57.301: [app] INFO: BSF initialize...done (../src/bsf/app.c:31)
+05/15 17:12:57.336: [sbi] INFO: [8dee4418-5070-41f1-80a0-d530f8467cd3] NF registered [Heartbeat:10s] (../lib/sbi/nf-sm.c:214)
+05/15 17:22:18.070: [sbi] WARNING: [8dee4418-5070-41f1-80a0-d530f8467cd3] HTTP response error [500] (../lib/sbi/nf-sm.c:274)
+05/15 17:22:18.070: [sbi] INFO: [8dee4418-5070-41f1-80a0-d530f8467cd3] NF de-registered (../lib/sbi/nf-sm.c:240)
+05/15 17:22:20.072: [sbi] WARNING: [8dee4418-5070-41f1-80a0-d530f8467cd3] Retry to registration with NRF (../lib/sbi/nf-sm.c:402)
+05/15 17:22:22.121: [app] INFO: SIGTERM received (../src/main.c:53)
+05/15 17:22:22.121: [app] INFO: Open5GS daemon terminating... (../src/main.c:226)
+05/15 17:22:22.122: [core] ERROR: epoll failed (4:Interrupted system call) (../lib/core/ogs-epoll.c:216)

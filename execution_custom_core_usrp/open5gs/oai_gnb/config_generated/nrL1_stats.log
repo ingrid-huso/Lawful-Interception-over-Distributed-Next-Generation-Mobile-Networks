@@ -1,0 +1,38 @@
+Blacklisted PRBs 4/106
+-7.-7.-7.-7.-7.-7.-8.-8.-8.-8.-8.-7.-7.-7.-7.-7.-7.-7.-7.-7.-7.-6.-6.-6.-6.
+-6.-6.-6.-6.-5.-6.-5.-4.-4.-3.-3.-3.-3.-3.-2.-2.-1. 0. 1. 1. 2. 3. 5. 6. 7.
+10. X. X. X. X.10. 7. 7. 5. 3. 2. 1. 1. 0.-1.-1.-2.-3.-2.-3.-4.-4.-3.-4.-4.
+-5.-5.-6.-5.-5.-6.-6.-6.-6.-7.-7.-7.-7.-7.-7.-7.-7.-7.-6.-7.-7.-7.-9.-8.-8.
+-7.-7.-7.-8.-8.-7.
+max_IO = 27 (50), min_I0 = 8 (97), avg_I0 = 17 dB
+PRACH I0 = 0.0 dB
+DLSCH RNTI faa5: current_Qm 2, current_RI 1, total_bytes TX 356646
+ULSCH RNTI faa5, 679: ulsch_power[0] 29,3 ulsch_noise_power[0] 10.0, sync_pos 2
+                 round_trials 99137(3.0e-04):30(3.0e-05):3(0.0e+00):0, DTX 6, current_Qm 2, current_RI 1, total_bytes RX/SCHED 0/1676
+
+.-4.-3.-3.
+-3.-4.-3.-3.-3.-3.-3.-3.-3.-3.-4.-4.-3.-4.-4.-3.-3.-3.-3.-3.-4.-4.-3.-3.-3.
+-3.-3.-3.-4.-4.-4.-4.-4.-3.-3.-4.-4.-4.-4.-4.-4.-3.-3.-3.-3.-4.-4.-4.
+max_IO = 33 (134), min_I0 = 14 (0), avg_I0 = 18 dB
+PRACH I0 = 1.7 dB
+DLSCH RNTI 40e1: current_Qm 2, current_RI 1, total_bytes TX 4017
+ULSCH RNTI 40e1, 439: ulsch_power[0] 42,0 ulsch_noise_power[0] 14.3, sync_pos -13
+                 round_trials 1046(0.0e+00):0(0.0e+00):0(0.0e+00):0, DTX 0, current_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+
+
+
+
+
+
+tal_bytes TX 48501
+ULSCH RNTI 1584, 536: ulsch_power[0] 15,6 ulsch_noise_power[0] 0.0, sync_pos 3
+                 round_trials 14126(0.0e+00):0(0.0e+00):0(0.0e+00):0, DTX 15, current_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+
+(0.0e+00):0(0.0e+00):0, DTX 12, current_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+ULSCH RNTI  113, 834: ulsch_power[0] 0,0 ulsch_noise_power[0] 0.0, sync_pos 0
+                 round_trials 0(-nan):0(-nan):0(-nan):0, DTX 0, current_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+
+urrent_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+ULSCH RNTI  10f, 830: ulsch_power[0] 0,0 ulsch_noise_power[0] 0.0, sync_pos 0
+                 round_trials 0(-nan):0(-nan):0(-nan):0, DTX 0, current_Qm 0, current_RI 0, total_bytes RX/SCHED 0/0
+

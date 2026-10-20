@@ -1,0 +1,53 @@
+version: '3'
+
+services:
+  nr_ue1:
+    image: docker_ueransim_2_core
+    container_name: nr_ue_1
+    network_mode: "none"
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    stdin_open: true
+    tty: true
+    #IMPORTANTISSIMO:bypassa CMD /ueransim_image_init.sh
+    command: ["/bin/bash", "-lc", "sleep infinity"]
+    devices:
+      - /dev/cdc-wdm2:/dev/cdc-wdm2
+      - /dev/ttyUSB0:/dev/ttyUSB0
+      - /dev/ttyUSB1:/dev/ttyUSB1
+      - /dev/ttyUSB4:/dev/ttyUSB4
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /run/dbus:/run/dbus
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=ue-new-1
+
+  nr_ue2:
+    image: docker_ueransim_2_core
+    container_name: nr_ue_2
+    network_mode: "none"
+    privileged: true
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+    stdin_open: true
+    tty: true
+    command: ["/bin/bash", "-lc", "sleep infinity"]
+    devices:
+      - /dev/cdc-wdm3:/dev/cdc-wdm3
+      - /dev/ttyUSB0:/dev/ttyUSB5
+      - /dev/ttyUSB1:/dev/ttyUSB6
+      - /dev/ttyUSB1:/dev/ttyUSB9
+    volumes:
+      - ./ueransim:/mnt/ueransim
+      - /run/dbus:/run/dbus
+      - /etc/timezone:/etc/timezone:ro
+      - /etc/localtime:/etc/localtime:ro
+    env_file: [.env]
+    environment:
+      - COMPONENT_NAME=ue-new-2
